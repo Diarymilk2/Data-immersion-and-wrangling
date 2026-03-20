@@ -1,0 +1,99 @@
+# 🎬 Movie Dataset Cleaning Project
+
+## 📌 Overview
+
+This project focuses on cleaning and preprocessing a raw movie dataset containing inconsistencies such as missing values, duplicate records, incorrect formats, and invalid entries.
+
+The goal is to transform the dataset into a clean, structured format suitable for analysis and further data science tasks.
+
+---
+
+## 📂 Dataset Description
+
+The dataset contains information about movies with the following columns:
+
+- Movie_ID
+- Title
+- Genre
+- Release_Year
+- Director
+- Cast_Lead
+- IMDB_Rating
+- Box_Office_USD
+- Runtime_mins
+- Language
+- Country
+
+---
+
+## ⚠️ Issues in the Dataset
+
+The raw dataset had several problems:
+
+- Duplicate rows  
+- Missing values  
+- Inconsistent text formatting (e.g., ENGLISH, english)  
+- Invalid numerical values (ratings > 10 or negative)  
+- Incorrect Box Office format ($, commas)  
+- Extra spaces  
+- Mixed data types  
+
+---
+
+## 🧹 Data Cleaning Steps
+
+1. Removed duplicates  
+2. Trimmed spaces  
+3. Standardized text (Title Case)  
+4. Converted data types  
+5. Cleaned Box Office values  
+6. Fixed invalid values  
+7. Filled missing values  
+8. Fixed genre inconsistencies  
+9. Removed rows with missing titles  
+10. Reset index  
+
+---
+
+## 🛠️ Technologies Used
+
+- Python  
+- Pandas  
+- NumPy  
+- OpenPyXL  
+
+---
+
+## ▶️ How to Run
+
+1. Install dependencies:
+   ```
+   pip install pandas numpy openpyxl
+   ```
+
+2. Place `movies.xlsx` in the folder  
+
+3. Run:
+   ```
+   python Datset.py
+   ```
+
+4. Output:
+   ```
+   cleaned_movies.xlsx
+   ```
+
+---
+
+## 📊 Output
+
+- Clean dataset  
+- No duplicates  
+- Consistent formatting  
+- Ready for analysis  
+
+---
+
+## 👨‍💻 Author
+
+Hemal
